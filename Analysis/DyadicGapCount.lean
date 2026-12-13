@@ -1,4 +1,8 @@
-import Analysis.ActualDyadicTail
+module
+
+public import Analysis.ActualDyadicTail
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- The original counting convention: positive starts <= x and lengths in

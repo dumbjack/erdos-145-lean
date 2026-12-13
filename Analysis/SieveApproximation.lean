@@ -1,5 +1,9 @@
-import Analysis.GapWitnessBounds
-import Analysis.FiniteSieveGapDensity
+module
+
+public import Analysis.GapWitnessBounds
+public import Analysis.FiniteSieveGapDensity
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 noncomputable def trueSquarefree (n : Nat) : Bool := by

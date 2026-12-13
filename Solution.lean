@@ -22,15 +22,23 @@ open scoped BigOperators Topology
 
 namespace Erdos145Registry
 
+theorem squarefreeInfinite : {n : ℕ | Squarefree n}.Infinite :=
+  by
+  apply Nat.infinite_setOfPred_prime.mono
+  intro n hn
+  exact (Nat.Prime.prime hn).squarefree
+
 /-- The normalized moment of squarefree gaps converges for every real α ≥ 0. -/
 theorem moments_converge :
     ∀ α ≥ (0 : ℝ), ∃ β : ℝ,
       Tendsto (fun x : ℝ => 1 / x * ∑ n ∈
         (Finset.Icc 0 ⌊x⌋₊).preimage (Nat.nth Squarefree)
-          (Nat.nth_injective Nat.squarefree_infinite).injOn,
+          (Nat.nth_injective squarefreeInfinite).injOn,
         ((Nat.nth Squarefree (n + 1) : ℝ) -
           (Nat.nth Squarefree n : ℝ)) ^ α)
         atTop (nhds β) := by
   exact JSP146.AgentB.Analysis.erdos145_unconditional
+
+#print axioms moments_converge
 
 end Erdos145Registry

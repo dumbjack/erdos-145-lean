@@ -1,4 +1,8 @@
-import Analysis.CorePolynomialOps
+module
+
+public import Analysis.CorePolynomialOps
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 def ascCompose : List Int → List Int → List Int

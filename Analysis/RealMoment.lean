@@ -1,8 +1,12 @@
-import Analysis.ABCMaxGapTheorem
-import Mathlib.Analysis.SpecialFunctions.Pow.Real
-import Mathlib.Algebra.Order.Floor.Semiring
-import Mathlib.Topology.MetricSpace.Cauchy
-import Mathlib.Tactic
+module
+
+public import Analysis.ABCMaxGapTheorem
+public import Mathlib.Analysis.SpecialFunctions.Pow.Real
+public import Mathlib.Algebra.Order.Floor.Semiring
+public import Mathlib.Topology.MetricSpace.Cauchy
+public import Mathlib.Tactic
+
+@[expose] public section
 
 open scoped BigOperators
 open Filter

@@ -1,4 +1,8 @@
-import Analysis.BelyiSupportState
+module
+
+public import Analysis.BelyiSupportState
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 def BelyiSupportState.endpoint (s : BelyiSupportState) (x : Int) : Prop := ascEval x s.P=0 ∨ ascEval x s.P=(s.c:Int)

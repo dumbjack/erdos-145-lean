@@ -1,4 +1,8 @@
-import Analysis.CoreSyntheticDivision
+module
+
+public import Analysis.CoreSyntheticDivision
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Addition with zero padding, on ascending coefficient lists. -/

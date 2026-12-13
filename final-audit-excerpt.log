@@ -1,6 +1,0 @@
-[4803/4804] Built OAI.NumberTheory.ABC.Main (2.9s)
-[4804/4804] Built Analysis.OpenAIABCBridge (4.9s)
-'JSP146.AgentB.Analysis.abcConjecture_of_OpenAI' depends on axioms: [propext, Classical.choice, Quot.sound]
-'JSP146.AgentB.Analysis.erdos145_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (4804 jobs).
-Exit code: 0

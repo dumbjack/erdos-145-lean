@@ -1,4 +1,8 @@
-import Analysis.CodeFibers
+module
+
+public import Analysis.CodeFibers
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- A duplicate-free list contained in a second list has no greater length. -/

@@ -1,4 +1,8 @@
-import Analysis.MomentStartIdentity
+module
+
+public import Analysis.MomentStartIdentity
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 noncomputable def sequenceMomentSum (w : Nat → Nat) (i : Nat) : Nat :=

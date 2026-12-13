@@ -1,4 +1,8 @@
-import Analysis.Erdos145Final
+module
+
+public import Analysis.Erdos145Final
+
+@[expose] public section
 
 open Filter
 open scoped BigOperators

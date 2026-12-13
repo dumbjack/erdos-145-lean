@@ -1,5 +1,9 @@
-import Lean
-import Analysis.PeriodicCount
+module
+
+public import Lean
+public import Analysis.PeriodicCount
+
+@[expose] public section
 
 namespace JSP146.AgentB.Analysis
 

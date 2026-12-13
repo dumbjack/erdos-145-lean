@@ -1,7 +1,11 @@
-import Analysis.CanonicalABC
-import Mathlib.Data.Nat.Nth
-import Mathlib.Analysis.SpecificLimits.Basic
-import Mathlib.Data.Finset.Preimage
+module
+
+public import Analysis.CanonicalABC
+public import Mathlib.Data.Nat.Nth
+public import Mathlib.Analysis.SpecificLimits.Basic
+public import Mathlib.Data.Finset.Preimage
+
+@[expose] public section
 
 open scoped BigOperators
 open Filter

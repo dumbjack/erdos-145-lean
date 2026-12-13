@@ -1,6 +1,10 @@
-import Analysis.DistinctWords
-import Analysis.IntervalModuliTail
-import Analysis.GranvilleTailAssembly
+module
+
+public import Analysis.DistinctWords
+public import Analysis.IntervalModuliTail
+public import Analysis.GranvilleTailAssembly
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- No two distinct lists in a family share a position. -/

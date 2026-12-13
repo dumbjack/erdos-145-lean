@@ -1,4 +1,8 @@
-import Analysis.MomentTail
+module
+
+public import Analysis.MomentTail
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- One term of a finite weighted moment inherits the exact density Cauchy

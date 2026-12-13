@@ -1,6 +1,10 @@
-import Lean
-import Analysis.PeriodicCount
-import Analysis.InclusionExclusionCore
+module
+
+public import Lean
+public import Analysis.PeriodicCount
+public import Analysis.InclusionExclusionCore
+
+@[expose] public section
 
 namespace JSP146.AgentB.Analysis
 

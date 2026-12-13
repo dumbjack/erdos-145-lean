@@ -1,5 +1,9 @@
-import Analysis.BelyiCollapseState
-import Analysis.PolynomialCertificateGrowth
+module
+
+public import Analysis.BelyiCollapseState
+public import Analysis.PolynomialCertificateGrowth
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 def consecutiveRoots (L : Nat) : List Int := (List.range L).map (fun j : Nat => -(j:Int))

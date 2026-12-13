@@ -1,4 +1,8 @@
-import Analysis.SieveApproximation
+module
+
+public import Analysis.SieveApproximation
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- A common period for all square divisors up to y. Composite factors are

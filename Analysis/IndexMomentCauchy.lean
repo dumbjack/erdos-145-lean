@@ -1,4 +1,8 @@
-import Analysis.SequenceMoment
+module
+
+public import Analysis.SequenceMoment
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Cauchy criterion for nonnegative rational frequencies f(x)/x,

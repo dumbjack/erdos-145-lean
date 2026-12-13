@@ -1,4 +1,8 @@
-import Analysis.LowCutoffAggregate
+module
+
+public import Analysis.LowCutoffAggregate
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 theorem low_actual_tuple_candidate (T A k L : Nat) (m p : Fin (k+1) → Nat)

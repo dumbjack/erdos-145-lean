@@ -1,4 +1,8 @@
-import Lean
+module
+
+public import Lean
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Ascending integer coefficients, evaluated by Horner's rule. -/

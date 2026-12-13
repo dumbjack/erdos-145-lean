@@ -1,5 +1,9 @@
-import Lean
-import Analysis.OffsetEncoding
+module
+
+public import Lean
+public import Analysis.OffsetEncoding
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Finite enumeration of ordered words, without identifying permutations. -/

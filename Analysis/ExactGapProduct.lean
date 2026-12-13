@@ -1,4 +1,8 @@
-import Analysis.ConcreteLocalProduct
+module
+
+public import Analysis.ConcreteLocalProduct
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 noncomputable def patternProduct (y : Nat) (s : List Nat) : Nat :=

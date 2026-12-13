@@ -1,6 +1,10 @@
-import Lean
-import Analysis.GranvilleTailCore
-import Analysis.OffsetEncoding
+module
+
+public import Lean
+public import Analysis.GranvilleTailCore
+public import Analysis.OffsetEncoding
+
+@[expose] public section
 
 namespace JSP146.AgentB.Analysis
 

@@ -1,4 +1,8 @@
-import Analysis.ScaledWeightMoments
+module
+
+public import Analysis.ScaledWeightMoments
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Exact distance <= 1/d between two nonnegative fractions a/b and c/e.

@@ -1,4 +1,8 @@
-import Analysis.FixedBlockGapBridge
+module
+
+public import Analysis.FixedBlockGapBridge
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Product of L consecutive positive integers starting at a. -/

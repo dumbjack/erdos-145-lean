@@ -1,5 +1,9 @@
-import Analysis.ConsecutiveRadicalBridge
-import Analysis.SquarefreeSuccessor
+module
+
+public import Analysis.ConsecutiveRadicalBridge
+public import Analysis.SquarefreeSuccessor
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 def CoreSquarefree (n : Nat) : Prop := ∀ p, CorePrime p → ¬ p^2 ∣ n

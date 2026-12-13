@@ -1,5 +1,9 @@
-import Analysis.MaximumGapBridge
-import Analysis.SquarefreeSuccessor
+module
+
+public import Analysis.MaximumGapBridge
+public import Analysis.SquarefreeSuccessor
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 theorem sumN_cons' (a : α) (l : List α) (f : α → Nat) :

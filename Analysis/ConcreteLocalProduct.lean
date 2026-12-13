@@ -1,4 +1,8 @@
-import Analysis.FiniteCRTProduct
+module
+
+public import Analysis.FiniteCRTProduct
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 noncomputable def cutoffPrimes (y : Nat) : List Nat := by

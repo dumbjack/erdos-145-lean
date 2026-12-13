@@ -1,4 +1,8 @@
-import Analysis.IndexMomentCauchy
+module
+
+public import Analysis.IndexMomentCauchy
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Addition is continuous in the exact rational-frequency Cauchy criterion. -/

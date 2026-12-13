@@ -1,5 +1,9 @@
-import Analysis.RationalApproximation
-import Analysis.LowCutoffAggregate
+module
+
+public import Analysis.RationalApproximation
+public import Analysis.LowCutoffAggregate
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- A finite-block square-product estimate: the missing polynomial-radical

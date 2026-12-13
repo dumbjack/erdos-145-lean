@@ -1,4 +1,8 @@
-import Analysis.MomentCauchy
+module
+
+public import Analysis.MomentCauchy
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- The precise pointwise small-gap consequence of the ABC route needed here.

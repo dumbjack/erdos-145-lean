@@ -1,6 +1,10 @@
-import Analysis.BetaPeakFactor
-import Analysis.CorePolynomialCompose
-import Analysis.BelyiNormalization
+module
+
+public import Analysis.BetaPeakFactor
+public import Analysis.CorePolynomialCompose
+public import Analysis.BelyiNormalization
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Polynomial pair with a controlled radical support. The support is not

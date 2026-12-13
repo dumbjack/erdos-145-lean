@@ -1,5 +1,9 @@
-import Analysis.CorePolynomialOps
-import Analysis.BetaFiniteCollapse
+module
+
+public import Analysis.CorePolynomialOps
+public import Analysis.BetaFiniteCollapse
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 theorem ascEval_firstTwo (cs : List Int) (z : Int) :

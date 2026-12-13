@@ -1,4 +1,8 @@
-import Analysis.WitnessInjection
+module
+
+public import Analysis.WitnessInjection
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 theorem nodup_flatMap_of_disjoint {α β : Type} (l : List α) (f : α → List β)

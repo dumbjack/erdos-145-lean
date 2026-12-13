@@ -1,4 +1,8 @@
-import Analysis.BelyiNormalization
+module
+
+public import Analysis.BelyiNormalization
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Coefficients in descending order; integer polynomial evaluation at a natural. -/

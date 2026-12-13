@@ -1,4 +1,8 @@
-import Analysis.GapDensityCauchy
+module
+
+public import Analysis.GapDensityCauchy
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Equality of residues gives divisibility of the nonnegative difference. -/

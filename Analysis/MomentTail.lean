@@ -1,5 +1,9 @@
-import Analysis.DyadicGapCount
-import Analysis.GapDensityCauchy
+module
+
+public import Analysis.DyadicGapCount
+public import Analysis.GapDensityCauchy
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 def gapBand (T : Nat) : List Nat := (List.range (2*T)).filter (fun t => decide (T ≤ t))

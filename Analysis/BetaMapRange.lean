@@ -1,4 +1,8 @@
-import Lean
+module
+
+public import Lean
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Products in this file are deliberately core-only. -/

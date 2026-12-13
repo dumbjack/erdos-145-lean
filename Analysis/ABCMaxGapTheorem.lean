@@ -1,4 +1,8 @@
-import Analysis.BelyiCertificateExtraction
+module
+
+public import Analysis.BelyiCertificateExtraction
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- The fixed-width certificate exists for every L>=2, without hypotheses.

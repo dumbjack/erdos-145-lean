@@ -1,7 +1,11 @@
-import Lean
-import Analysis.FiniteUnionBound
-import Analysis.LargeSquareUnionBound
-import Analysis.ReciprocalSquareTail
+module
+
+public import Lean
+public import Analysis.FiniteUnionBound
+public import Analysis.LargeSquareUnionBound
+public import Analysis.ReciprocalSquareTail
+
+@[expose] public section
 
 namespace JSP146.AgentB.Analysis
 

@@ -1,5 +1,9 @@
-import Analysis.Round16Audit
-import OAI.NumberTheory.ABC.Main
+module
+
+public import Analysis.Round16Audit
+public import OAI.NumberTheory.ABC.Main
+
+@[expose] public section
 
 open Filter
 open scoped BigOperators

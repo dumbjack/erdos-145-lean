@@ -1,7 +1,11 @@
-import Lean
-import Analysis.PeriodicCount
-import Analysis.CombinatorialTupleBound
-import Analysis.ResidueProgressionBound
+module
+
+public import Lean
+public import Analysis.PeriodicCount
+public import Analysis.CombinatorialTupleBound
+public import Analysis.ResidueProgressionBound
+
+@[expose] public section
 
 namespace JSP146.AgentB.Analysis
 

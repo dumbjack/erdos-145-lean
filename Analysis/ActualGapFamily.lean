@@ -1,4 +1,8 @@
-import Analysis.LowCutoffTail
+module
+
+public import Analysis.LowCutoffTail
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 abbrev GapPair := Nat × Nat

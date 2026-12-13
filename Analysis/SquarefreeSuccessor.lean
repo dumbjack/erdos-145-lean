@@ -1,5 +1,9 @@
-import Analysis.ActualGapFamily
-import Analysis.ConcreteSievePeriod
+module
+
+public import Analysis.ActualGapFamily
+public import Analysis.ConcreteSievePeriod
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Elementary prime-divisor existence, using the project's exact core prime definition. -/

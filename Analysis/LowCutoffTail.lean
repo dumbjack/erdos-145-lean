@@ -1,4 +1,8 @@
-import Analysis.LowCutoffWitness
+module
+
+public import Analysis.LowCutoffWitness
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 open JSP146.AgentB.Core
 

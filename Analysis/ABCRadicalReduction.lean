@@ -1,4 +1,8 @@
-import Analysis.CoreRadical
+module
+
+public import Analysis.CoreRadical
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Integer-exponent formulation of the ordinary ABC conjecture, restricted

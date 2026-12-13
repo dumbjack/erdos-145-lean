@@ -1,8 +1,12 @@
-import Lean
-import Analysis.OffsetEnumeration
-import Analysis.GranvilleTailCore
-import Analysis.ReciprocalSquareTail
-import Analysis.PrimeSquareCRT
+module
+
+public import Lean
+public import Analysis.OffsetEnumeration
+public import Analysis.GranvilleTailCore
+public import Analysis.ReciprocalSquareTail
+public import Analysis.PrimeSquareCRT
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Sum with explicit Nat recursion, independent of Mathlib. -/

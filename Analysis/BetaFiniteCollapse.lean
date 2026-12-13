@@ -1,4 +1,8 @@
-import Analysis.BetaMapRange
+module
+
+public import Analysis.BetaMapRange
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- An unreduced nonnegative rational in [0,1]. This representation never

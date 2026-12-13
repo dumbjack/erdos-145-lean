@@ -1,4 +1,8 @@
-import Analysis.ConcreteSievePeriod
+module
+
+public import Analysis.ConcreteSievePeriod
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- The square-root remainder is at most x/y after an explicit threshold. -/

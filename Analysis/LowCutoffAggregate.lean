@@ -1,4 +1,8 @@
-import Analysis.ActualGapClassification
+module
+
+public import Analysis.ActualGapClassification
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- At T>=40000, the smaller linear cutoff still guarantees square modulus

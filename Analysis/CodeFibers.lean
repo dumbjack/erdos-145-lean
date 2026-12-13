@@ -1,4 +1,8 @@
-import Analysis.TupleMass
+module
+
+public import Analysis.TupleMass
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Full code has zero at its anchor; only k non-anchor codes are enumerated. -/

@@ -1,4 +1,8 @@
-import Analysis.ActualGapFamily
+module
+
+public import Analysis.ActualGapFamily
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- A deterministic (noncomputable) global witness selection; a repeated

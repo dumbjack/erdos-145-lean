@@ -1,6 +1,10 @@
-import Lean
-import Analysis.ResidueProgressionBound
-import Analysis.FiniteUnionBound
+module
+
+public import Lean
+public import Analysis.ResidueProgressionBound
+public import Analysis.FiniteUnionBound
+
+@[expose] public section
 
 namespace JSP146.AgentB.Analysis
 

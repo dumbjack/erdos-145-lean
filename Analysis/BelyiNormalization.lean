@@ -1,4 +1,8 @@
-import Analysis.ABCRadicalReduction
+module
+
+public import Analysis.ABCRadicalReduction
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Certificate prior to dividing the three polynomial values by their gcd.

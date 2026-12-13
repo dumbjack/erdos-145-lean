@@ -1,6 +1,10 @@
-import Lean
-import Analysis.CombinatorialTupleBound
-import Analysis.GranvilleTailCore
+module
+
+public import Lean
+public import Analysis.CombinatorialTupleBound
+public import Analysis.GranvilleTailCore
+
+@[expose] public section
 
 namespace JSP146.AgentB.Analysis
 

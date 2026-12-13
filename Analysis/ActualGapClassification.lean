@@ -1,4 +1,8 @@
-import Analysis.ExactGapProduct
+module
+
+public import Analysis.ExactGapProduct
+
+@[expose] public section
 namespace JSP146.AgentB.Analysis
 
 /-- Splitting off modulus 2 before applying the telescoping bound at 2. -/

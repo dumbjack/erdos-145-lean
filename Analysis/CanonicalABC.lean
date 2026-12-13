@@ -1,6 +1,9 @@
-import Analysis.RealMoment
-import Mathlib.Data.Nat.Squarefree
-import Mathlib.RingTheory.Radical
+module
+
+public import Analysis.RealMoment
+public import Mathlib.Data.Nat.Squarefree
+
+@[expose] public section
 
 open scoped BigOperators
 open Filter
