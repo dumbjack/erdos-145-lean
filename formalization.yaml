@@ -1,0 +1,74 @@
+version: "v0.4"
+project:
+  name: "Erdős problem 145: convergence of all squarefree-gap moments"
+  description: >-
+    Lean formalization of convergence of the normalized moments of gaps
+    between consecutive squarefree natural numbers for every nonnegative
+    real exponent. The downstream development formalizes the implication
+    from classical ABC and uses the OpenAI ABC theorem to remove that
+    hypothesis. The existing Lean 4.34.1 target passed its build and axiom
+    audit; this registry adapter is a preparation draft, not a verified port.
+  authors: ["dumbjack"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["dumbjack"]
+classification:
+  arxiv: ["math.NT", "math.LO"]
+  msc2020: ["11N25", "11N37", "03B35"]
+sources:
+  - title: "ABC allows us to count squarefrees"
+    authors: ["Andrew Granville"]
+    id: "doi:10.1155/S1073792898000592"
+    type: "paper"
+    location: "https://doi.org/10.1155/S1073792898000592"
+    relationship: formalizes
+    note: "The mathematical implication is credited to Granville; the ABC hypothesis is discharged by the cited upstream formalization."
+    author_endorsement: not-contacted
+  - title: "Erdős problem 145"
+    location: "https://www.erdosproblems.com/145"
+    type: "web post"
+    relationship: background
+    note: "Original problem statement."
+related_formalizations:
+  - id: "https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/OAI/NumberTheory/ABC"
+    relationship: builds-on
+    note: "Upstream ABC theorem and proof credited to OpenAI and contributors; no authorship of that work is claimed. Existing verified downstream build uses Lean 4.34.1."
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/145.lean"
+    relationship: adapts
+    note: "Standard formal problem statement, not a proof dependency."
+status:
+  scope: >-
+    All real exponents alpha at least zero; finite real limit exists with no
+    extra ABC hypothesis in the verified original target. No explicit
+    numerical formula for each limit is claimed. The registry adapter and
+    newer toolchain migration are not yet verified.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: ["ChatGPT (historical model versions not fully recorded)"]
+      framework: "AI-led Lean 4 proof development"
+      tool_setup: "AI-assisted mathematical decomposition, iterative Lean compilation, migration, source hashes and target axiom audit."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "Colab Linux CPU; GitHub Actions configured separately"
+      prompting_notes: "Formalize the conditional squarefree-gap argument, link the published ABC theorem, and preserve the exact problem statement."
+  spend_usd: "not tracked"
+  notes: "The human maintainer directed the project and approved release. AI was the primary driver of code and report preparation. No human line-by-line review is claimed."
+fidelity:
+  divergences: "The claim is the existence of the limit in Erdős #145, with the same cutoff by the left endpoint and all nonnegative real exponents. No explicit limit values claimed."
+review:
+  status: "preparation draft; original target computationally checked"
+  reviewers: []
+  notes: "The original Lean 4.34.1 Colab target completed 4804 jobs with exit 0 and only the three standard axiom dependencies. No newer-toolchain build or Comparator pass claimed for this adapter. Counts are source-level for the original downstream proof, excluding the deliberate Challenge hole."
+alignment:
+  namespace: Erdos145Registry
+  statements:
+    - source: "Erdős problem 145; Formal Conjectures erdos_145"
+      lean: "Erdos145Registry.moments_converge"
+      module: "Solution"
+      status: "partial"
+      note: "Registry wrapper drafted against the proven original target; not yet built or compared under a Palomar-supported toolchain."
+acknowledgements: "Andrew Granville, Paul Erdős, OpenAI ABC contributors, Formal Conjectures, Lean and Mathlib contributors."
