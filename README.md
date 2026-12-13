@@ -1,22 +1,28 @@
-# JSP-000146 / Erdős Problem 145 — Lean 4 formalization
+# JSP-000270 — Erdős problem 324: polynomial Sidon sequences
 
-Published by [dumbjack](https://github.com/dumbjack), with AI-assisted research and formalization (ChatGPT). Round 17 migrates the earlier conditional development and links it to the actual OpenAI ABC theorem. Mathematical background: Andrew Granville, *ABC Allows Us to Count Squarefrees* (1998). The upstream ABC proof belongs to OpenAI and its contributors; it is not claimed as our own. No independent mathematical audit of that upstream result is claimed.
+Original project contribution by GitHub user **dumbjack**, developed with AI assistance. This contribution uses, and does not claim authorship of, upstream OpenAI mathematical results and Mathlib.
 
-## Target and verification
+## Statement
 
-The final theorem is `JSP146.AgentB.Analysis.erdos145_unconditional` in [Analysis/OpenAIABCBridge.lean](Analysis/OpenAIABCBridge.lean). It asserts convergence of normalized moments of gaps between consecutive squarefree integers for every real exponent α ≥ 0. See [Erdős #145](https://www.erdosproblems.com/145) and [Formal Conjectures #145](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/145.lean). It uses `Nat.nth Squarefree` and the same finite-set cutoff convention as the benchmark. The final theorem has no ABC premise.
+Entry point: [FinalUnconditional.lean](FinalUnconditional.lean), theorem `JSP000270.Round20.erdos324`.
 
-On 2026-12-13, the target dependency closure compiled in Colab: 4804 jobs, exit code 0. The target axiom audit lists only propext, Classical.choice, Quot.sound. See [final-audit-excerpt.log](final-audit-excerpt.log). Prize verification and independent review remain pending. Historical modules outside the target closure are included but not all were rebuilt.
+```lean
+∃ f : ℤ[X], {(a,b) : ℕ × ℕ | a < b}.InjOn
+  (fun (a,b) => f.eval (a : ℤ) + f.eval (b : ℤ))
+```
 
-## Reproduction
+This agrees with the main question of [Erdős 324](https://www.erdosproblems.com/324) and [Formal Conjectures, Erdos324.erdos_324](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/324.lean). It does not claim the separate quintic variant.
 
-Run `bash reproduce.sh /absolute/path/to/fresh-workspace` with Git, elan, network access and sufficient RAM/disk. The script checks out the pinned OpenAI repository, overlays the Analysis modules, extends its Lake configuration, restores Mathlib cache and builds the target.
+## Proof outline
 
-- OpenAI upstream: [0a7d702ba75db81ba09de7600adeefcd637588c1](https://github.com/openai/math/commit/0a7d702ba75db81ba09de7600adeefcd637588c1)
-- Lean 4.34.1: [lean-toolchain](lean-toolchain)
-- Mathlib: d13f23b723b8a846827a245b89c10fc7d3f11612
-- Full upstream dependency lock: [lake-manifest.json](lake-manifest.json)
-- Target check: `lake env lean Analysis/OpenAIABCBridge.lean` in the resulting upstream lean directory.
-- Source reconstruction checksums: [SHA256SUMS.txt](SHA256SUMS.txt), [COLAB_CHANGED_SHA256.txt](COLAB_CHANGED_SHA256.txt).
+The upstream uniform linear-forms theorem gives initial four-term estimates outside a polynomial locus and the three-term bound needed for curve sufficiency. For every nondegenerate irreducible component of the initial exceptional polynomial, the function-field coordinate argument forces at least three marked places. With D the degree of the initial equation, slope D+3 suffices on all such components, including genus zero. Combining these estimates with the estimate off the exceptional locus yields a uniform four-term height bound on nondegenerate points. Rational chart and radical comparisons transfer this bound to primitive integer collisions. A primitive collision of positive k-th powers has logarithmic height at least k log H, where H is the maximum base and H≥2, and logarithmic radical at most 4 log H. For sufficiently large k, these contradict the uniform estimate. Common-divisor descent handles arbitrary positive collisions, and shifting the argument by one gives (X+1)^k on nonnegative integers.
 
-This is the dedicated public proof repository. The earlier public evidence commit remains at https://github.com/dumbjack/awards/commit/cf7fce423fd47ea4e044e82cbd3fbd21b0371d96 . Original project code is offered under Apache-2.0; all upstream material retains its existing licenses. The original Round 16 proof and the Round 17 verification records are retained separately.
+## Evidence and limitations
+
+The Round 20 source build (2026-12-13 UTC) exited 0 on Lean 4.34.1. The final theorem, target adapter and upstream uniform linear-forms theorem report only `propext`, `Classical.choice`, and `Quot.sound`. See [final log](evidence/final-unconditional.build.log), [axiom audit](evidence/axioms.log), [environment evidence](evidence/Environment.evidence.txt), and [round report](evidence/round20-report.md). These are historical local build logs, not a clean CI receipt for this public commit. The complete original source environment was not independently restored; cached Mathlib was used; additional exact-module replay timed out. Clean pinned build and independent replay remain outstanding. No assertion of prize priority, acceptance, or independent verification is made.
+
+## Reproduction (proposed procedure, not yet executed)
+
+Install elan and Lean `leanprover/lean4:v4.34.1`. Clone [openai/math](https://github.com/openai/math) at commit `0a7d702ba75db81ba09de7600adeefcd637588c1`. Its lean/lake-manifest.json pins Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. The public upstream manifest is copied here for comparison. Follow upstream dependency setup, then run `bash build.sh /absolute/path/to/openai-math/lean`. This proposed script builds the imported upstream modules and compiles all 19 local sources in dependency order; it has not yet been executed. The final source includes the axiom audit.
+
+License: Apache-2.0 for the project contribution; upstream dependencies retain their original licenses and attribution.

@@ -1,0 +1,112 @@
+=== surfaceglue.attempt2.log ===
+'JSP000270.Round20.estimate_mono_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round20.estimate_polynomial_locus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round20.estimate_of_initial_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== curvenondegenerate.attempt3.log ===
+'JSP000270.Round20.curve_pair_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round20.curve_coordinate_nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round20.curve_coordinate_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== marks-replay.log ===
+TwoPlaceDivisorExport.lean:12:8: warning: Overlapping instance parameters in `opposite_orders`:
+
+⚠️ `[FinitenessOfSupport]` and `[DivisorTheory]` each imply `[PlaceTheory]`.
+💡️ Of these, `[FinitenessOfSupport]` may be removed.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+TwoPlaceDivisorExport.lean:27:8: warning: Overlapping instance parameters in `constant_ratio_of_two_places`:
+
+⚠️ `[FinitenessOfSupport]` and `[DivisorTheory]` each imply `[PlaceTheory]`.
+💡️ Of these, `[FinitenessOfSupport]` may be removed.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+TwoPlaceDivisorExport.lean:46:0: warning: automatically included section variable(s) unused in theorem `JSP000270.Round16.order_zero_off_marks`:
+  [IsCurve F]
+  [FinitenessOfSupport]
+  [DivisorTheory]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsCurve F] [FinitenessOfSupport] [DivisorTheory] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+TwoPlaceDivisorExport.lean:46:8: warning: Overlapping instance parameters in `order_zero_off_marks`:
+
+⚠️ `[FinitenessOfSupport]` and `[DivisorTheory]` each imply `[PlaceTheory]`.
+💡️ Of these, `[FinitenessOfSupport]` may be removed.
+
+Note: This linter can be disabled with `set_option linter.overlappingInstances false`
+'JSP000270.Round16.opposite_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round16.constant_ratio_of_two_places' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round16.order_zero_off_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+TwoPlaceDivisorExport.lean:64:0: warning: automatically included section variable(s) unused in theorem `JSP000270.Round16.no_unique_min`:
+  [IsCurve F]
+  [DivisorTheory]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsCurve F] [DivisorTheory] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+TwoPlaceDivisorExport.lean:65:24: warning: Variable name `hab` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hab
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'JSP000270.Round16.no_unique_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round16.two_place_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round16.complementary_pair_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round16.two_place_normalized_constants' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round16.three_marks_of_nonconstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+'JSP000270.Round20.curve_three_marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+CURVE_EXIT=0
+
+=== initial-suff.attempt2.log ===
+'JSP000270.Round20.log_genus_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round20.curve_estimate_of_suff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round20.nondegenerate_estimate_of_initial_suff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round20.erdos324_of_initial_suff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== formsclosure.attempt1.log ===
+FormsClosure.lean:21:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+FormsClosure.lean:22:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'OAI.NumberTheory.Vojta.Unbounded.Four.functionFieldTheory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.Four.heightMachine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.Four.suff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.Four.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.computableExceptionalDegree_of_forms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OAI.NumberTheory.Vojta.Unbounded.absoluteTriple_of_computableExceptionalDegree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'JSP000270.Round20.erdos324_of_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== targetaudit.build.log ===
+'JSP000270.Round20.target_of_forms' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
+
+=== final-unconditional.build.log ===
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'JSP000270.Round20.erdos324' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round20.erdos324_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0

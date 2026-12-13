@@ -1,0 +1,6 @@
+Native Lean 4.34.1 commit 5045d0056413266e57c625dcd7c365b10e377c52.
+Previous Round19 toolchain, ABC cache and source checkpoint recovered and hash-checked. This round independently rechecked all 49 R19 manifest-listed Drive file SHA256 values (49/49 matched).
+Historical original-lake-manifest.json (SHA256 b0848e3682e0e50761a717d4ea92a40321db8d695a22d3790b3e8b8b13814168) reports Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612, and contains the other pinned package commits.
+Reported upstream OpenAI source commit 0a7d702ba75db81ba09de7600adeefcd637588c1; not independently confirmed from complete git tree. The relevant recovered source files are original historical R13 archive contents, verified against its internal checksum manifest. Native source rebuild logs and hashes archived separately.
+Mathlib/cache used from verified cloud split archive. Complete original source split absent in accessible Drive folder (only 8/66 parts). Thus no complete clean Lake build or accepted full Environment.lock; this is Workspaces source compilation evidence, not Verified manifest.
+All successful source builds are native version, no mixed 4.36 oleans. R20 separate overlay of R19 path; original upstream source unmodified.

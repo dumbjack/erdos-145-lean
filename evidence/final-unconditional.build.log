@@ -1,0 +1,6 @@
+'OAI.NumberTheory.Vojta.Unbounded.LinearForms.uniformFormsBound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'JSP000270.Round20.erdos324' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP000270.Round20.erdos324_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT=0
