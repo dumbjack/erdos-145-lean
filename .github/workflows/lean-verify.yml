@@ -15,8 +15,6 @@ jobs:
     name: Clean build and axiom audit
     runs-on: ubuntu-24.04
     timeout-minutes: 180
-    env:
-      PROOF_WORKSPACE: ${{ runner.temp }}/jsp146-proof
     steps:
       - name: Check out the exact submitted revision
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
@@ -45,6 +43,7 @@ jobs:
           curl --fail --silent --show-error --location --retry 3 https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
           sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          echo "PROOF_WORKSPACE=$RUNNER_TEMP/jsp146-proof" >> "$GITHUB_ENV"
 
       - name: Reproduce the pinned upstream and complete proof build
         shell: bash
