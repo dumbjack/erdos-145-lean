@@ -1,0 +1,31 @@
+import Analysis.RationalApproximation
+
+open JSP146.AgentB.Analysis
+
+#print axioms startMoment_between_successors
+#print axioms sequenceMoment_eq_startMoment
+#print axioms trueGapCount_zero_eq_startOne
+#print axioms squarefree_count_before_sequence
+#print axioms squarefree_count_lower
+#print axioms frequencyCauchy_eventual_linear
+#print axioms frequencyCauchy_ratio
+#print axioms startWeightedMoment_frequencyCauchy
+#print axioms squarefreeCount_frequencyCauchy
+#print axioms sequenceWeightedMoment_cauchy
+#print axioms sequencePowerMoment_cauchy
+#print axioms frequencyCauchy_add
+#print axioms frequencyCauchy_zero
+#print axioms sequenceMomentSum_add
+#print axioms sequenceMomentSum_zero
+#print axioms sequenceScaledWeightMoment_cauchy
+#print axioms sequenceRationalWeightMoment_cauchy
+#print axioms fractionClose_symm
+#print axioms fractionClose_halfPrecision
+#print axioms fractionClose_triangle
+#print axioms sequenceMoment_approx_compare
+#print axioms sequenceMoment_approx_close
+#print axioms sequenceApproxMoment_joint_cauchy
+
+#check sequenceApproxMoment_joint_cauchy
+#check sequenceWeightedMoment_cauchy
+#check sequencePowerMoment_cauchy

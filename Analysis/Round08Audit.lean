@@ -1,0 +1,30 @@
+import Analysis.ConcreteLocalProduct
+open JSP146.AgentB.Analysis
+#print axioms mul_root_le
+#print axioms cutoff_period_count_le
+#print axioms fixed_cutoff_scaled_error
+#print axioms trueGap_density_cauchy
+#print axioms dvd_sub_of_same_mod
+#print axioms crt_pair_injective
+#print axioms mem_residueGrid
+#print axioms residueGrid_nodup
+#print axioms residueGrid_length
+#print axioms complete_of_equal_length
+#print axioms crt_pair_image_complete
+#print axioms countP_same_members
+#print axioms countP_grid_and
+#print axioms crt_pair_count_product
+#print axioms localTests_congr
+#print axioms dvd_finProd_each
+#print axioms localTests_period
+#print axioms localTests_count_product
+#print axioms primeSquare_local_count_product
+#print axioms mem_cutoffPrimes
+#print axioms cutoffPrimes_nodup
+#print axioms primeAt_prime
+#print axioms primeAt_injective
+#print axioms localTests_true_iff
+#print axioms shiftLocal_mod_true_iff
+#print axioms patternGood_eq_localTests
+#print axioms concrete_pattern_count_product
+#print axioms gapWitness_tail

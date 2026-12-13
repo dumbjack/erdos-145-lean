@@ -1,0 +1,20 @@
+import Analysis.ConsecutiveRadicalBridge
+open JSP146.AgentB.Analysis
+#print axioms complete_blocks_count_le
+#print axioms gap_fixed_block_survivors
+#print axioms pow_le_finProd
+#print axioms gap_prime_product_lower
+#print axioms le_mul_of_square_le_mul_square
+#print axioms pointwiseGapPowerBound_of_fixedBlock
+#print axioms consecutiveProduct_pos
+#print axioms dvd_consecutiveProduct
+#print axioms consecutiveProduct_upper
+#print axioms prime_dvd_quotient_of_square_dvd
+#print axioms chosenPrimeProduct_mul_squarefree_dvd
+#print axioms fixedBlock_of_consecutiveSquarefreeDivisorBound
+#print axioms pointwiseGapPowerBound_of_consecutiveSquarefreeDivisorBound
+#print axioms sequencePowerMoment_cauchy_of_consecutiveSquarefreeDivisorBound
+#print axioms sequenceApproxMoment_joint_cauchy_of_consecutiveSquarefreeDivisorBound
+#check pointwiseGapPowerBound_of_consecutiveSquarefreeDivisorBound
+#check sequencePowerMoment_cauchy_of_consecutiveSquarefreeDivisorBound
+#check sequenceApproxMoment_joint_cauchy_of_consecutiveSquarefreeDivisorBound
