@@ -8,9 +8,9 @@ project:
     from classical ABC and uses the OpenAI ABC theorem to remove that
     hypothesis. The Lean 4.36.0 port builds the full unconditional target and registry
     Solution, with only the three standard permitted axioms.
-  authors: ["dumbjack"]
+  authors: ["洪浩淼 (Hong Haomiao)"]
   license: "Apache-2.0"
-  responsible_maintainers: ["dumbjack"]
+  responsible_maintainers: ["洪浩淼 (Hong Haomiao)"]
 classification:
   arxiv: ["math.NT", "math.LO"]
   msc2020: ["11N25", "11N37", "03B35"]
@@ -47,19 +47,19 @@ automation:
   methods:
     - method: agent
       models: ["ChatGPT (historical model versions not fully recorded)"]
-      framework: "AI-led Lean 4 proof development"
-      tool_setup: "AI-assisted mathematical decomposition, iterative Lean compilation, migration, source hashes and target axiom audit."
+      framework: "AI-generated Lean 4 proof development"
+      tool_setup: "AI-generated mathematical decomposition, iterative Lean compilation, migration, source hashes and target axiom audit."
       cost:
         wall_time: "not tracked"
         spend_usd: "not tracked"
         hardware: "Colab Linux CPU; GitHub Actions configured separately"
       prompting_notes: "Formalize the conditional squarefree-gap argument, link the published ABC theorem, and preserve the exact problem statement."
   spend_usd: "not tracked"
-  notes: "The human maintainer directed the project and approved release. AI was the primary driver of code and report preparation. No human line-by-line review is claimed."
+  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed."
 fidelity:
   divergences: "The claim is the existence of the limit in Erdős #145, with the same cutoff by the left endpoint and all nonnegative real exponents. No explicit limit values claimed."
 review:
-  status: "self-reviewed; Lean compilation and axiom audit passed; external review pending"
+  status: "Lean compilation and axiom audit passed; external review pending"
   reviewers: []
   notes: "The Lean 4.36.0 build completed 9817 jobs for the unconditional target; Challenge and Solution also compiled separately, and the latter has only propext, Classical.choice and Quot.sound. Comparator and registry review are not yet claimed. The deliberate Challenge hole is excluded from the Solution sorry count."
 alignment:
