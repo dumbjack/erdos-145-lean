@@ -1,6 +1,11 @@
 # JSP-000146 / Erdős Problem 145 — Lean 4 formalization
 
-Published by [dumbjack](https://github.com/dumbjack), with AI-assisted research and formalization (ChatGPT). Round 17 migrates the earlier conditional development and links it to the actual OpenAI ABC theorem. Mathematical background: Andrew Granville, *ABC Allows Us to Count Squarefrees* (1998). The upstream ABC proof belongs to OpenAI and its contributors; it is not claimed as our own. No independent mathematical audit of that upstream result is claimed.
+**Contribution and AI disclosure**
+
+洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed.
+
+
+AI agents (ChatGPT) generated the project’s Lean proofs. Round 17 migrates the earlier conditional development and links it to the actual OpenAI ABC theorem. Mathematical background: Andrew Granville, *ABC Allows Us to Count Squarefrees* (1998). The upstream ABC proof belongs to OpenAI and its contributors; it is not claimed as our own. No independent mathematical audit of that upstream result is claimed.
 
 ## Target and verification
 
