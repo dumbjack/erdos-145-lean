@@ -55,7 +55,7 @@ automation:
         hardware: "Colab Linux CPU; GitHub Actions configured separately"
       prompting_notes: "Formalize the conditional squarefree-gap argument, link the published ABC theorem, and preserve the exact problem statement."
   spend_usd: "not tracked"
-  notes: "洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed."
+  notes: "Hong Haomiao (洪浩淼, @dumbjack) selected the problem, defined the criteria for ranking research problems, and organized the multi-agent workflow. He maintains this repository and provided the computing resources and model budget. ChatGPT generated the Lean proofs for the squarefree gap moments, building on Granville’s argument and the ABC theorem formalized by OpenAI and its contributors. The maintainer relies on the reported mechanical checks. He has not independently reviewed the mathematical argument and does not claim to understand the full proof. Credit for prior results and formalizations belongs to the cited authors."
 fidelity:
   divergences: "The claim is the existence of the limit in Erdős #145, with the same cutoff by the left endpoint and all nonnegative real exponents. No explicit limit values claimed."
 review:

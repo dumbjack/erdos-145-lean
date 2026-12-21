@@ -1,9 +1,10 @@
 # Erdős problem 145 — unconditional squarefree-gap moment convergence
 
-**Contribution and AI disclosure**
+**Human-directed project · AI-generated Lean proofs**
 
-洪浩淼 (Hong Haomiao) (GitHub: dumbjack) helped design the automation workflow and serves as project maintainer. AI agents generated the new mathematical reasoning and Lean proofs for this project. The maintainer claims no personal authorship of the mathematical arguments or proof code. Credit for prior results and formalizations belongs to the cited authors. Verification used automated tools. No independent human mathematical review is claimed.
+Hong Haomiao (洪浩淼, [@dumbjack](https://github.com/dumbjack)) selected the problem, defined the criteria for ranking research problems, and organized the multi-agent workflow. He maintains this repository and provided the computing resources and model budget.
 
+ChatGPT generated the Lean proofs for the squarefree gap moments, building on Granville’s argument and the ABC theorem formalized by OpenAI and its contributors. The maintainer relies on the reported mechanical checks. He has not independently reviewed the mathematical argument and does not claim to understand the full proof.
 
 The mathematical implication from ABC is credited to Andrew Granville, *ABC allows us to count squarefrees* (1998); the ABC proof is credited to OpenAI and contributors. This project claims the downstream formalization and compatibility work, not authorship of ABC.
 
